@@ -1,16 +1,23 @@
-## Hi there 👋
+<img src="assets/header.svg" width="100%" alt="Daniel Bezerra. Infraestrutura, Microsoft 365 e segurança. Fundador da MESHWISE, Recife/PE.">
 
-<!--
-**danielbezerra2021/danielbezerra2021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### O que eu faço
 
-Here are some ideas to get you started:
+| Área | Na prática |
+|---|---|
+| **Microsoft 365** | Administração, migração de e-mail, automação com PowerShell e Graph API |
+| **Infraestrutura** | Redes, VPN, Wi-Fi corporativo e servidores |
+| **Segurança** | Proteção de endpoints, hardening e adequação à LGPD |
+| **Desenvolvimento** | APIs, sistemas web e integrações |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos
+
+<p>
+<img src="assets/sstcore.svg" width="49%" alt="SSTCORE: SaaS de avaliação de riscos psicossociais, com Node.js, PostgreSQL e Docker">
+<img src="assets/minimercado.svg" width="49%" alt="Minimercado autônomo: totem de autoatendimento e gestão central de lojas, estoque e vendas, em Python">
+</p>
+
+<sub>O código desses projetos é privado.</sub>
+
+### Tecnologias
+
+`Python` `FastAPI` `Django` `Node.js` `PostgreSQL` `Docker` `PowerShell` `Microsoft Graph`
