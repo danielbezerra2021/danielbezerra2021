@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-label="Minimercado autônomo">
+<rect x="1" y="1" width="598" height="318" rx="14" fill="#0A1B3D" stroke="#2A4170" stroke-width="2"/>
+<text x="32" y="62" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="700" fill="#fff">Minimercado autônomo</text>
+<text x="32" y="102" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="21" fill="#C5D3EE">Totem de autoatendimento e gestão central</text>
+<text x="32" y="131" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="21" fill="#C5D3EE">de lojas, estoque e vendas.</text>
+<path d="M184 220H416" stroke="#00D4FF" stroke-width="2" stroke-opacity=".6"/>
+<circle r="5" fill="#fff"><animateMotion dur="3s" repeatCount="indefinite" path="M108 220H492"/></circle>
+<rect x="32" y="178" width="152" height="84" rx="10" fill="#0F2450" stroke="#00D4FF" stroke-width="1.5"/><text x="108" y="215" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">Totem</text><text x="108" y="242" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9FB4DA">na loja</text>
+<rect x="224" y="178" width="152" height="84" rx="10" fill="#0F2450" stroke="#00D4FF" stroke-width="1.5"/><text x="300" y="215" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">Sede</text><text x="300" y="242" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9FB4DA">Python</text>
+<rect x="416" y="178" width="152" height="84" rx="10" fill="#0F2450" stroke="#00D4FF" stroke-width="1.5"/><text x="492" y="215" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">Gestão</text><text x="492" y="242" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9FB4DA">web</text>
+</svg>
